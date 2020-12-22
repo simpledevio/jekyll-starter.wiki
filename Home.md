@@ -8,17 +8,20 @@ This template saves you a few steps when creating a new blank Jekyll project. In
 - Gemfile.lock
 - .gitignore
 - README.md
+- A JavaScript file (assets/js/main.js)
 
 
 ## Download
 
 To download this starter project, click the green Code button and select Download ZIP. Then unzip the file after downloading.
 
-## Before you start
+## Setup
 
 Before starting this project, make sure you have Bundler installed. You can install Bundler by running `gem install bundler` inside your terminal.
 
 Next, navigate to the project folder in your terminal and run `bundle install`. This will install Jekyll and its dependencies on your computer (if you don't already have it installed).
+
+To start the project, run `bundle exec jekyll serve -l`.
 
 ## Folders to create
 
