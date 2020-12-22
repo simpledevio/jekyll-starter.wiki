@@ -1,4 +1,4 @@
-Welcome to the jekyll-starter wiki!
+Welcome to the jekyll-starter wiki! If you'd like to learn more about Jekyll, visit our [Jekyll Basics page on Simple Dev](https://simpledev.io/jekyll/jekyll-basics/).
 
 ## Purpose of this project
 
